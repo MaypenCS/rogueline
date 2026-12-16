@@ -1,0 +1,22 @@
+# Matches rogueline/demo.py and tools/make_sample_pcap.py — for the offline demo.
+protected_networks:
+  - ssid: "HomeNet"
+    bssid: "02:00:00:aa:aa:01"
+    security: "WPA2"
+
+detection:
+  deauth:
+    window_seconds: 10
+    flood_threshold: 20
+  evil_twin:
+    enabled: true
+  karma:
+    enabled: true
+    distinct_ssid_threshold: 8
+    window_seconds: 30
+
+alerting:
+  log_file: "sample-alerts.jsonl"
+  desktop_notify: false
+  webhook_url: ""
+  cooldown_seconds: 60

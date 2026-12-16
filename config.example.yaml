@@ -1,0 +1,33 @@
+# ─────────────────────────────────────────────────────────────────────────
+#  RogueLine configuration
+#
+#  Describe the networks you OWN or trust. RogueLine raises an alert when
+#  something impersonates them (evil twin), quietly downgrades their
+#  security, or floods them with deauthentication frames.
+#
+#  Tip: you don't have to fill this in by hand. Run:
+#       sudo rogueline learn -i wlan0mon --seconds 60 -o config.yaml
+#  ...near your own router and RogueLine will write this file for you.
+# ─────────────────────────────────────────────────────────────────────────
+
+protected_networks:
+  - ssid: "YourHomeSSID"
+    bssid: "aa:bb:cc:dd:ee:ff"    # your router's MAC (optional, but recommended)
+    security: "WPA2"              # expected: OPEN | WEP | WPA | WPA2 | WPA3
+
+detection:
+  deauth:
+    window_seconds: 10
+    flood_threshold: 20          # deauth/disassoc frames per BSSID in window -> alert
+  evil_twin:
+    enabled: true
+  karma:
+    enabled: true
+    distinct_ssid_threshold: 8   # one AP answering this many different SSIDs -> alert
+    window_seconds: 30
+
+alerting:
+  log_file: "rogueline-alerts.jsonl"
+  desktop_notify: false          # Linux: uses notify-send if present
+  webhook_url: ""                # optional: each alert is POSTed here as JSON
+  cooldown_seconds: 60           # suppress repeats of the same alert within this window
