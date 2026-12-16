@@ -7,7 +7,7 @@ name = "rogueline"
 version = "0.1.0"
 description = "Defensive wireless intrusion detection — catches deauth floods, evil twins and rogue APs."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Maypen Cybersecurity" }]

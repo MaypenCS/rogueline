@@ -6,7 +6,7 @@ Target: Thu Dec 17, 2026. Ship only if every box in "Wednesday" is ticked.
 - [x] Repo MaypenCS/rogueline created (private) with code, tests, README, LICENSE, CHANGELOG
 - [x] Both November live-mode bugs fixed (channel hopper crash on Python 3.10/3.12; silent empty dashboard on a bad interface or missing sudo)
 - [x] Tests pass locally on Python 3.11, 3.12, 3.13
-- [ ] CI green on GitHub (Python 3.9–3.13)
+- [ ] CI green on GitHub (Python 3.10–3.13)
 - [ ] Romaine: install on MCSS (Linux Mint) and run `rogueline demo`
 - [ ] Optional: live test on MCSS with a monitor-mode adapter (`learn`, then `monitor`)
 - [ ] Record the demo GIF/video: `rogueline demo` in a dark terminal, ~100 columns wide; save as `docs/demo.gif` and uncomment the line in README

@@ -46,7 +46,7 @@ for using it lawfully.
 
 ## Install
 
-Requires Python 3.9+.
+Requires Python 3.10+.
 
 ```bash
 git clone https://github.com/MaypenCS/rogueline.git
